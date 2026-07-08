@@ -9,7 +9,7 @@ GIT
 GITHUB
 
 ## Auteur
-TETE TCHEYI Apéfa Eyram Rebecca
+HEGNON Komi Thierry 
 
 ## Ce que j'ai appris
 Dans cet exercice j'ai appris à créer un projet HTML &CSS ?utiliser Git,Github,faire des comits,modifier un README,et envoyer un projet sur Github
